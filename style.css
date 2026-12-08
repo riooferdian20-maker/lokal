@@ -14,7 +14,7 @@ body {
     color: #20372d;
 }
 
-/* NAVBAR */
+
 .navbar {
     background: #183b2d;
     padding: 22px 7%;
@@ -51,7 +51,7 @@ body {
     color: #d5ed65;
 }
 
-/* HERO */
+
 .hero {
     background: #183b2d;
     color: white;
@@ -128,7 +128,7 @@ body {
     letter-spacing: 3px;
 }
 
-/* ABOUT */
+
 .about {
     padding: 90px 7%;
     display: flex;
@@ -178,7 +178,7 @@ body {
     color: #a4c83c;
 }
 
-/* SPORTS */
+
 .sports {
     padding: 85px 7%;
     background: #e7eadb;
@@ -253,7 +253,7 @@ body {
     line-height: 1.7;
 }
 
-/* ATHLETES */
+
 .athletes {
     padding: 90px 7%;
     background: #183b2d;
@@ -321,7 +321,7 @@ body {
     line-height: 1.6;
 }
 
-/* NEWS */
+
 .news {
     padding: 85px 7%;
     background: #f4f1e8;
@@ -417,7 +417,7 @@ body {
     line-height: 1.8;
 }
 
-/* FOOTER */
+
 footer {
     background: #183b2d;
     color: white;
@@ -477,7 +477,7 @@ footer {
     font-size: 12px;
 }
 
-/* RESPONSIVE TABLET */
+
 @media screen and (max-width: 900px) {
 
     .athlete-grid {
@@ -493,7 +493,7 @@ footer {
     }
 }
 
-/* RESPONSIVE HP */
+
 @media screen and (max-width: 600px) {
 
     .navbar {
